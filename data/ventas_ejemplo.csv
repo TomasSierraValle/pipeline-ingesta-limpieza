@@ -1,0 +1,12 @@
+id_venta,fecha,id_cliente,producto,cantidad,precio_unitario,region
+1001,2026-10-01,501,Teclado,2,25000,AMBA
+1002,2026-10-01,502,Mouse,1,12000,AMBA
+1003,2026-10-02,503,Monitor,1,185000,Centro
+1003,2026-10-02,503,Monitor,1,185000,Centro
+1004,2026-10-03,504,Auriculares,2,32000,Norte
+1005,2026-10-03,505,Webcam,,45000,AMBA
+1006,2026-10-04,,Mouse,3,12000,Sur
+1007,2026-10-04,507,Teclado,1,25000,
+1008,2026-10-05,508,Monitor,2,185000,Centro
+1009,2026-10-05,509,Mouse,2,,Norte
+1010,2026-10-06,510,Webcam,1,45000,AMBA
